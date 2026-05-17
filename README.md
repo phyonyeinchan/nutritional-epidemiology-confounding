@@ -3,7 +3,7 @@
 ## 🌐 Live Project Deployment
 Get hands-on experience with our epidemiological pipeline. Access the fully responsive analytical dashboard, interactive directed acyclic graph (DAG) equivalents, and crude vs. adjusted model comparison interfaces:
 
-### [👉 CLICK HERE TO VIEW THE FULL INTERACTIVE REPORT](https://github.io)
+### [👉 CLICK HERE TO VIEW THE FULL INTERACTIVE REPORT]https://phyonyeinchan.github.io/nutritional-epidemiology-confounding/
 
 ## Background / Objective
 **Author: Phyo Nyein Chan**

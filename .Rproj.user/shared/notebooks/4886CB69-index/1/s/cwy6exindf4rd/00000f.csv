@@ -1,0 +1,19 @@
+"0","library(dagitty)"
+"0","library(ggdag)"
+"0",""
+"0","# Define the structural causal model"
+"0","nutritional_dag <- dagify("
+"0","  CHD ~ Coffee + Smoking + Age,"
+"0","  Coffee ~ Smoking,"
+"0","  Exposure = ""Coffee"","
+"0","  Outcome = ""CHD"","
+"0","  labels = c(""Coffee"" = ""Coffee Exposure"", ""CHD"" = ""Heart Disease"", "
+"0","             ""Smoking"" = ""Smoking Confounder"", ""Age"" = ""Age Confounder"")"
+"0",")"
+"1","[1m[33mError[39m in `purrr::map_chr()`:[22m
+[38;5;232m[36mℹ[38;5;232m In index: 3.
+[36mℹ[38;5;232m With name: Exposure.[39m
+[1mCaused by error in `char_fmla[[3]]`:[22m
+[33m![39m subscript out of bounds
+[90mRun `]8;;x-r-run:rlang::last_trace()rlang::last_trace()]8;;` to see where the error occurred.[39m
+"

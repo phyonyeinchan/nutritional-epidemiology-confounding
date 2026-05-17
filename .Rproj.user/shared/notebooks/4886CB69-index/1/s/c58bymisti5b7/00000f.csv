@@ -1,0 +1,2 @@
+"0","crude_model <- glm(chd ~ coffee, data = cohort_data, family = binomial)"
+"0","tab_model(crude_model, title = ""Table 2.1: Crude Unadjusted Model"")"

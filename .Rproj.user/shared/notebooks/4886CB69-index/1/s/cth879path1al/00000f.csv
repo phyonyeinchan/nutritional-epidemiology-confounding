@@ -1,0 +1,5 @@
+"0","library(dagitty)"
+"0","library(ggdag)"
+"0","```{r dag-analysis}"
+"2","Error: attempt to use zero-length variable name
+"
